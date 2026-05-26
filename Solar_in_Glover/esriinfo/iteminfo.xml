@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ESRI_ItemInformation Culture='en-GB'>
+<name>Solar_in_Glover</name>
+<guid>4C82728B-E707-4AB0-9198-818ADD3BC90D</guid>
+<version>1.0</version>
+<created></created>
+<modified></modified>
+<catalogpath></catalogpath>
+<snippet>Solar in Glover throughout 2024</snippet>
+<description></description>
+<summary>Solar in Glover throughout 2024</summary>
+<title>Solar_in_Glover</title>
+<tags></tags>
+<type>Project Package</type>
+<typekeywords>
+<typekeyword>Project Package</typekeyword>
+<typekeyword>ppkx</typekeyword>
+<typekeyword>Project</typekeyword>
+<typekeyword>2D</typekeyword>
+<typekeyword>ArcGIS Pro</typekeyword>
+</typekeywords>
+<thumbnail>thumbnail/thumbnail.png</thumbnail>
+<documentation></documentation>
+<url></url>
+<spatialreference></spatialreference>
+<minScale>591657527.591555</minScale>
+<maxScale>1128.4971760000001</maxScale>
+<datalastModifiedTime></datalastModifiedTime>
+<accessinformation></accessinformation>
+<licenseinfo></licenseinfo>
+</ESRI_ItemInformation>

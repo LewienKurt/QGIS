@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ESRI_ItemInformation Culture='en-GB'>
+<name>Sevilla Heat Resilience Index</name>
+<guid>0662A9DE-981F-4D23-9185-0B0CC9E42A7C</guid>
+<version>1.0</version>
+<created></created>
+<modified></modified>
+<catalogpath></catalogpath>
+<snippet>Sevilla Heat Resilience Index project.</snippet>
+<description></description>
+<summary>Sevilla Heat Resilience Index project.</summary>
+<title>Sevilla Heat Resilience Index</title>
+<tags>Sevilla</tags>
+<type>Project Package</type>
+<typekeywords>
+<typekeyword>Project Package</typekeyword>
+<typekeyword>ppkx</typekeyword>
+<typekeyword>Project</typekeyword>
+<typekeyword>2D</typekeyword>
+<typekeyword>ArcGIS Pro</typekeyword>
+</typekeywords>
+<thumbnail>thumbnail/thumbnail.png</thumbnail>
+<documentation></documentation>
+<url></url>
+<spatialreference></spatialreference>
+<minScale>591657527.591555</minScale>
+<maxScale>1128.4971760000001</maxScale>
+<datalastModifiedTime></datalastModifiedTime>
+<accessinformation></accessinformation>
+<licenseinfo></licenseinfo>
+</ESRI_ItemInformation>
